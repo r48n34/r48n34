@@ -1,4 +1,3 @@
-# 🥤 I drink Zero Coke
 ```bash
  ------------
 < $ yarn dev >
