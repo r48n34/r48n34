@@ -8,7 +8,7 @@
   </picture>
 </a>
 
-# Hi, I'm r48n34
+# Hi, I'm reemo
 
 **Reemo Studio** · Small studio, useful software.
 
